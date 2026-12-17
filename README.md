@@ -15,6 +15,8 @@
 9. Sequential recommendations II.
 10. Generative recommendations.
 11. Generative recommendations. LLM в RecSys.
+12. Графовые методы и кросс-доменные рекомендации.
+13. Reinforcement learning в рекомендациях.
 
 
 ### Contributors
